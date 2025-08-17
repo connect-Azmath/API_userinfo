@@ -22,8 +22,8 @@ def subtract(a:int, b:int):
 def sub_num(model : subtractmodel):
     return subtract(model.a, model.b)
 
-# print(subtract(,b))
-
+# print(subtract(a,b))
+  
 user_data = {
     1: {"name":"Az", "age":30},
     2: {"name":"Ak", "age":20},
